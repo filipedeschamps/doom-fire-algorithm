@@ -4,6 +4,8 @@ The classic [DOOM PSX fire effect](https://fabiensanglard.net/doom_fire_psx/)
 rendered live in your terminal using the kitty graphics protocol — no external
 dependencies, pure Go standard library.
 
+Original source repository: https://github.com/nicholasdille/doom-fire-kitty
+
 ## Requirements
 
 - A terminal with the [kitty graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/):
